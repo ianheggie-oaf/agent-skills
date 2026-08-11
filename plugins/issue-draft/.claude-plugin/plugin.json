@@ -1,0 +1,7 @@
+{
+  "name": "issue-draft",
+  "description": "Draft a GitHub issue title/body from OAF's org issue templates, for a human to file.",
+  "author": {
+    "name": "OpenAustralia Foundation"
+  }
+}

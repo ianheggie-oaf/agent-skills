@@ -1,0 +1,19 @@
+{
+  "name": "oaf-agent-skills",
+  "owner": {
+    "name": "OpenAustralia Foundation",
+    "url": "https://github.com/openaustralia"
+  },
+  "plugins": [
+    {
+      "name": "pr-review",
+      "source": "./plugins/pr-review",
+      "description": "Review a PR against OAF's process/compliance conventions (draft state, assignee, CLA disclosure, template compliance) alongside whatever code-quality review tooling is already in use."
+    },
+    {
+      "name": "issue-draft",
+      "source": "./plugins/issue-draft",
+      "description": "Draft a GitHub issue title/body from OAF's org issue templates, for a human to file."
+    }
+  ]
+}

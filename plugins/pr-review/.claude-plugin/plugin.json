@@ -1,0 +1,7 @@
+{
+  "name": "pr-review",
+  "description": "Review a PR against OAF's process/compliance conventions (draft state, assignee, CLA disclosure, template compliance) alongside whatever code-quality review tooling is already in use.",
+  "author": {
+    "name": "OpenAustralia Foundation"
+  }
+}
